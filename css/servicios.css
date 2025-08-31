@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  padding: 0;
+  cursor: url(../img/cursor__auto.webp00) auto;
+}
+
+a {
+  cursor: url(../img/cursor__pointer.webp), pointer;
+}
+
+section {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  font-size: 1rem;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section__img {
+  width: 10%;
+  top: 100px;
+  left: 50px;
+  transition: all 1s ease;
+}
+
+.section__img:hover {
+  transform: scale(1.5) rotate(360deg) translate(100px,-100px);
+}
